@@ -60,7 +60,7 @@ ii-greeter is a login screen made with the same shell and colors as your desktop
 
 ## Moving from end-4's dots-hyprland
 
-If you already use end-4's dots-hyprland, just run the setup as normal. Your installation will be upgraded automatically with all options retained.
+If you already use end-4's dots-hyprland, just run the setup as normal. Your installation will be upgraded automatically with all settings retained.
 
 However, the updated onboarding won't start. If you want, you can trigger it manually using `Super` + `Shift` + `Alt` + `/`
 
